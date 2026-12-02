@@ -550,6 +550,16 @@
       "minutes": 15,
       "date": "2026-12-01",
       "featured": true
+    },
+    {
+      "slug": "staubs-three-core-sizes-compared",
+      "title": "Staub's Three Core Sizes: 4-Quart, 5.5-Quart and 7-Quart Cocottes Compared",
+      "description": "Staub's own 7-quart White Truffle cocotte costs $299.95, nearly $19 less than its 5.5-quart sibling at $318.85. The size math inside one brand's own lineup, worked out properly.",
+      "category": "Buying guide",
+      "hero": "hero-staubs-three-core-sizes-compared",
+      "minutes": 14,
+      "date": "2026-12-02",
+      "featured": true
     }
   ]
 }
