@@ -560,6 +560,16 @@
       "minutes": 14,
       "date": "2026-12-02",
       "featured": true
+    },
+    {
+      "slug": "staub-matte-finish-vs-glossy-enamel",
+      "title": "Staub's Matte Finishes vs Its Glossy Colors: Is There an Actual Difference?",
+      "description": "Matte Black and Grenadine are the same cast iron under the same brand, finished two different ways. Whether the matte coating actually behaves differently in daily use, or just looks different on a shelf.",
+      "category": "Honest take",
+      "hero": "hero-staub-matte-finish-vs-glossy-enamel",
+      "minutes": 15,
+      "date": "2026-12-03",
+      "featured": true
     }
   ]
 }
