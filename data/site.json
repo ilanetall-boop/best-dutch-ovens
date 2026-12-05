@@ -580,6 +580,16 @@
       "minutes": 14,
       "date": "2026-12-04",
       "featured": true
+    },
+    {
+      "slug": "how-to-resize-a-dutch-oven-recipe",
+      "title": "Your Recipe Says 6 Quarts but Your Pot Is 4.5: How to Resize a Dutch Oven Recipe",
+      "description": "A braise written for a 6-quart pot doesn't just shrink by ratio when you own a 4.5-quart or a 7.25-quart one. The volume math that actually works, and the two things that never scale.",
+      "category": "How-to",
+      "hero": "hero-how-to-resize-a-dutch-oven-recipe",
+      "minutes": 15,
+      "date": "2026-12-05",
+      "featured": true
     }
   ]
 }

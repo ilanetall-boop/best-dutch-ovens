@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Recipe Says 6 Quarts but Your Pot Is 4.5: How to Resize a Dutch Oven Recipe</title>
+<meta name="description" content="A braise written for a 6-quart pot doesn't just shrink by ratio when you own a 4.5-quart or a 7.25-quart one. The volume math that actually works, and the two things that never scale.">
+<link rel="canonical" href="https://best-dutch-ovens.com/how-to-resize-a-dutch-oven-recipe">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Best Dutch Ovens">
+<meta property="og:title" content="Your Recipe Says 6 Quarts but Your Pot Is 4.5: How to Resize a Dutch Oven Recipe">
+<meta property="og:description" content="A braise written for a 6-quart pot doesn't just shrink by ratio when you own a 4.5-quart or a 7.25-quart one. The volume math that actually works, and the two things that never scale.">
+<meta property="og:image" content="https://best-dutch-ovens.com/images/hero-how-to-resize-a-dutch-oven-recipe.webp">
+<meta name="theme-color" content="#08190d">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="alternate icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root{
+    --ground:#f3f6f6; --surface:#ffffff; --surface-2:#e8f0ed;
+    --ink:#112218; --ink-soft:#254232; --muted:#61756b; --line:#dbe5e1;
+    --forest:#279658; --forest-deep:#156837; --forest-tint:#e7f6ee;
+    --brass:#a9803a; --brass-lite:#cfa666; --brass-tint:#f5ecdc;
+    --dark:#08190d; --dark-2:#112c19; --on-dark:#e9f2ee; --on-dark-mute:#9eb3a8;
+    --star:#d9a400;
+    --shadow:0 1px 2px rgba(35,16,22,.05),0 22px 48px -26px rgba(35,16,22,.32);
+    --shadow-sm:0 1px 2px rgba(35,16,22,.05),0 10px 24px -16px rgba(35,16,22,.26);
+    --radius:20px; --radius-sm:12px; --maxw:1120px;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+    --ground:#07140e; --surface:#0d1f14; --surface-2:#12291c;
+    --ink:#e9f2ee; --ink-soft:#c6d9cf; --muted:#92a49b; --line:#1c3929;
+    --forest:#7de4b6; --forest-deep:#a6f0cf; --forest-tint:#102b1b;
+    --brass:#d9b36a; --brass-lite:#e7c98c; --brass-tint:#241c0e;
+    --surface-2b:#12291c;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 24px 52px -28px rgba(0,0,0,.7);
+    --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 12px 26px -18px rgba(0,0,0,.6);
+  }}
+  :root[data-theme="dark"]{
+    --ground:#07140e; --surface:#0d1f14; --surface-2:#12291c;
+    --ink:#e9f2ee; --ink-soft:#c6d9cf; --muted:#92a49b; --line:#1c3929;
+    --forest:#7de4b6; --forest-deep:#a6f0cf; --forest-tint:#102b1b;
+    --brass:#d9b36a; --brass-lite:#e7c98c; --brass-tint:#241c0e;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 24px 52px -28px rgba(0,0,0,.7);
+    --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 12px 26px -18px rgba(0,0,0,.6);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);
+    font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+  a{color:inherit}
+  h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+  .serif{font-family:var(--serif)}
+  p{margin:0 0 1rem}
+  .eyebrow{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+  .tnum{font-variant-numeric:tabular-nums}
+  .stars{color:var(--star);letter-spacing:2px}
+
+  /* ---------- header ---------- */
+  header.site{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--ground) 82%,transparent);
+    backdrop-filter:saturate(1.3) blur(12px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-weight:700;letter-spacing:-.01em}
+  .brand .bn{font-family:var(--serif);font-size:1.16rem}
+  nav.site a{color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:600;letter-spacing:.01em;margin-left:22px;transition:color .2s}
+  nav.site a:hover{color:var(--ink)}
+  @media (max-width:660px){nav.site{display:none}}
+
+  /* ---------- hero (immersive dark, kitchen light) ---------- */
+  .hero{position:relative;background:radial-gradient(120% 90% at 80% -10%,var(--dark-2),var(--dark) 60%);color:var(--on-dark);overflow:hidden;isolation:isolate}
+  .caustic{position:absolute;inset:-30%;z-index:0;opacity:.5;pointer-events:none;filter:blur(30px);
+    background:
+      radial-gradient(28% 40% at 22% 30%,rgba(232,121,143,.26),transparent 60%),
+      radial-gradient(24% 34% at 74% 24%,rgba(217,179,106,.22),transparent 60%),
+      radial-gradient(30% 42% at 60% 78%,rgba(155,34,71,.30),transparent 62%);
+    animation:drift 22s ease-in-out infinite alternate}
+  .caustic.b{opacity:.35;animation-duration:30s;animation-direction:alternate-reverse;
+    background:
+      radial-gradient(26% 36% at 40% 60%,rgba(243,163,179,.22),transparent 60%),
+      radial-gradient(22% 30% at 85% 70%,rgba(217,179,106,.20),transparent 60%)}
+  @keyframes drift{0%{transform:translate3d(-2%,-1%,0) scale(1)}50%{transform:translate3d(3%,2%,0) scale(1.08)}100%{transform:translate3d(-1%,3%,0) scale(1.04)}}
+  .hero .wrap{position:relative;z-index:1;padding:74px 26px 88px}
+  .hero .eyebrow{color:var(--brass-lite)}
+  .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.5rem,1.4rem+4.6vw,4.7rem);letter-spacing:-.02em;max-width:15ch;margin:.5rem 0 0}
+  .hero h1 em{font-style:italic;color:var(--brass-lite)}
+  .hero .lede{font-size:1.24rem;line-height:1.55;color:var(--on-dark-mute);max-width:52ch;margin-top:1.3rem}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-size:.86rem;color:var(--on-dark-mute)}
+  .hero .meta b{color:var(--on-dark)}
+  .rule{height:1px;background:linear-gradient(90deg,var(--brass),transparent);border:0;margin:26px 0 0;max-width:220px}
+
+  /* ---------- #1 feature (the centerpiece) ---------- */
+  .feature{position:relative;z-index:2;margin:-56px 0 0}
+  .feature .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+    display:grid;grid-template-columns:1.1fr 1fr;overflow:hidden}
+  .feature .left{padding:38px}
+  .feature .kick{display:inline-flex;align-items:center;gap:9px;color:var(--brass-text);font-weight:700;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase}
+  .feature .kick::before{content:"";width:26px;height:1px;background:var(--brass)}
+  .feature h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.8rem,1.2rem+2vw,2.7rem);margin:.5rem 0 .2rem}
+  .feature .verdict{color:var(--ink-soft);font-size:1.06rem;margin:.4rem 0 1rem;max-width:44ch}
+  .feature .rl{display:flex;align-items:center;gap:10px;font-size:.92rem;color:var(--muted);margin-bottom:1.2rem;flex-wrap:wrap}
+  .feature .rl b{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:9px;background:var(--forest);color:#fff;font-weight:700;
+    padding:14px 26px;border-radius:12px;text-decoration:none;box-shadow:var(--shadow-sm);transition:transform .15s,background .2s}
+  .btn:hover{background:var(--forest-deep);transform:translateY(-1px)}
+  .btn .arw{transition:transform .2s}.btn:hover .arw{transform:translateX(3px)}
+  .feature .right{background:linear-gradient(160deg,var(--dark-2),var(--dark));color:var(--on-dark);padding:38px;display:flex;flex-direction:column;justify-content:center;gap:6px;position:relative}
+  .feature .right .lab{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dark-mute)}
+  .feature .bigprice{font-family:var(--serif);font-size:clamp(3rem,2rem+4vw,4.4rem);font-weight:600;line-height:1;color:var(--brass-lite)}
+  .feature .bigprice sup{font-size:.4em;top:-1.2em;color:var(--on-dark)}
+  .feature .right .note{color:var(--on-dark-mute);font-size:.92rem;margin-top:6px;max-width:30ch}
+  .feature .right .mono{margin-top:16px;font-family:var(--serif);font-size:1.05rem;color:var(--on-dark)}
+  @media (max-width:820px){.feature .card{grid-template-columns:1fr}.feature .right{order:-1}}
+
+  /* ---------- generic section ---------- */
+  section{padding:44px 0}
+  .kicker{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+  .kicker .eyebrow{color:var(--forest-deep)}
+  .kicker::after{content:"";flex:1;height:1px;background:var(--line)}
+  .h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,1.2rem+1.7vw,2.5rem);letter-spacing:-.01em}
+  .sub{color:var(--muted);max-width:62ch;margin:.6rem 0 0}
+
+  .notes{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:24px}
+  .notes .n{background:var(--surface);padding:24px}
+  .notes .num{font-family:var(--serif);font-size:1.5rem;color:var(--brass-text);line-height:1}
+  .notes h3{font-size:1.02rem;font-weight:750;margin:.5rem 0 .35rem}
+  .notes p{font-size:.9rem;color:var(--muted);margin:0}
+  @media (max-width:820px){.notes{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.notes{grid-template-columns:1fr}}
+
+  /* comparison */
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);background:var(--surface);margin-top:22px}
+  table{border-collapse:collapse;width:100%;min-width:740px;font-size:.94rem}
+  thead th{background:var(--surface-2);text-align:left;padding:16px;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line)}
+  td{padding:15px 16px;border-bottom:1px solid var(--line);vertical-align:middle}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr:hover{background:var(--surface-2)}
+  td.name{font-family:var(--serif);font-weight:600;font-size:1.05rem}
+  .win td{background:var(--brass-tint)}
+  .win td.name{color:var(--brass-text)}
+  .win td:first-child{box-shadow:inset 3px 0 0 var(--brass)}
+  .price{font-weight:800;font-variant-numeric:tabular-nums}
+  .rev{color:var(--muted);font-size:.82rem}
+  .tget{display:inline-block;background:var(--ink);color:var(--surface);font-weight:700;font-size:.8rem;padding:8px 14px;border-radius:9px;text-decoration:none;white-space:nowrap;transition:background .2s}
+  .tget:hover{background:var(--forest-deep);color:#fff}
+
+  /* picks (editorial cards) */
+  .picks{display:flex;flex-direction:column;gap:26px;margin-top:26px}
+  .pick{display:grid;grid-template-columns:96px 1fr auto;gap:26px;align-items:start;
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:28px}
+  .pick .rank{font-family:var(--serif);font-size:2.6rem;color:var(--brass-text);line-height:.9;font-weight:600}
+  .pick .rank small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:8px}
+  .pick h3{font-family:var(--serif);font-weight:600;font-size:1.44rem}
+  .pick .who{color:var(--forest-deep);font-weight:700;font-size:.9rem;margin:.25rem 0 .5rem}
+  .pick .rl2{display:flex;align-items:center;gap:8px;font-size:.86rem;color:var(--muted);margin-bottom:.7rem;flex-wrap:wrap}
+  .pick .rl2 b{color:var(--ink)}
+  .pick p.body{margin:.2rem 0 0;color:var(--ink-soft)}
+  .quote{border-left:2px solid var(--brass);padding-left:14px;margin:.9rem 0 0;font-family:var(--serif);font-style:italic;color:var(--ink);font-size:1.02rem}
+  .aside{display:flex;flex-direction:column;align-items:flex-end;gap:12px;text-align:right;min-width:150px}
+  .aside .pr{font-family:var(--serif);font-size:2rem;font-weight:600;font-variant-numeric:tabular-nums;line-height:1}
+  .aside .tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .buy{display:inline-flex;align-items:center;gap:8px;background:var(--forest);color:#fff;font-weight:700;padding:11px 20px;border-radius:10px;text-decoration:none;transition:background .2s,transform .15s;font-size:.92rem}
+  .buy:hover{background:var(--forest-deep);transform:translateY(-1px)}
+  @media (max-width:820px){.pick{grid-template-columns:64px 1fr}.aside{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center;text-align:left;border-top:1px solid var(--line);padding-top:16px}}
+
+  /* method / faq */
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:22px}
+  @media (max-width:760px){.cols{grid-template-columns:1fr}}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm)}
+  .panel .eyebrow{color:var(--forest-deep)}
+  .panel h3{font-family:var(--serif);font-weight:600;font-size:1.3rem;margin:.5rem 0 .5rem}
+  .panel p{color:var(--muted);margin:0}
+  .faq details{border-top:1px solid var(--line);padding:16px 0}
+  .faq details:first-of-type{border-top:0}
+  .faq summary{cursor:pointer;font-family:var(--serif);font-size:1.12rem;list-style:none;display:flex;justify-content:space-between;gap:14px;color:var(--ink)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--brass-text);font-family:var(--sans);font-weight:700}
+  .faq details[open] summary::after{content:"–"}
+  .faq p{margin:.8rem 0 0;color:var(--muted)}
+
+  footer.site{margin-top:20px;background:var(--dark);color:var(--on-dark-mute)}
+  footer .wrap{padding:40px 26px}
+  footer .fbrand{font-family:var(--serif);color:var(--on-dark);font-size:1.2rem}
+  footer p{font-size:.84rem;margin:.6rem 0 0;max-width:80ch}
+  footer a{color:var(--brass-lite)}
+  /* imagery */
+  .hero .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+  .hero .himg{border-radius:20px;border:1px solid rgba(207,166,102,.4);box-shadow:0 30px 60px -30px rgba(0,0,0,.55);width:100%;height:auto;display:block}
+  @media (max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:30px}}
+  .fpimg{background:#fff;border-radius:14px;padding:14px;box-shadow:0 12px 28px -14px rgba(0,0,0,.5);width:min(230px,70%);margin-bottom:16px}
+  .fpimg img{width:100%;height:auto;display:block}
+  .aside .pimg{width:150px;height:150px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;align-items:center;justify-content:center}
+  .aside .pimg img{max-width:100%;max-height:100%;display:block}
+  @media (max-width:820px){.aside .pimg{width:96px;height:96px;padding:6px}}
+  td.name{display:flex;align-items:center;gap:12px}
+  .thumb{width:46px;height:46px;flex:0 0 auto;background:#fff;border:1px solid var(--line);border-radius:9px;padding:4px}
+  .thumb img{width:100%;height:100%;object-fit:contain;display:block}
+  :focus-visible{outline:2px solid var(--forest);outline-offset:3px;border-radius:5px}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.btn:hover,.buy:hover{transform:none}}
+</style>
+<style id="a11y">:root{--brass-text:#7a5e28;--star:#b07e00}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--brass-text:#e7c98c;--star:#e8b84b}}:root[data-theme="dark"]{--brass-text:#e7c98c;--star:#e8b84b}nav.site a{color:var(--ink-soft)}.stars{color:var(--star)}thead th{color:var(--ink-soft)}.rev{color:var(--ink-soft)}.kick{color:var(--brass-text)}.win td.name{color:var(--brass-text)}a.btn,a.buy,.btn,.buy{background:#238a52 !important;color:#fff !important;text-decoration:none !important}a.btn:hover,a.buy:hover,.btn:hover,.buy:hover{background:#156837 !important}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) a.btn,:root:not([data-theme="light"]) a.buy,:root:not([data-theme="light"]) .btn,:root:not([data-theme="light"]) .buy{background:#a6edcd !important;color:#0b2a1b !important}:root:not([data-theme="light"]) .btn:hover,:root:not([data-theme="light"]) .buy:hover{background:#c2f5de}}:root[data-theme="dark"] a.btn,:root[data-theme="dark"] a.buy,:root[data-theme="dark"] .btn,:root[data-theme="dark"] .buy{background:#a6edcd !important;color:#0b2a1b !important}</style>
+<style>
+  .article-hero{padding-top:40px}
+  .breadcrumb{font-size:.84rem;color:var(--muted);margin-bottom:16px}
+  .breadcrumb a{color:var(--muted);text-decoration:none}
+  .breadcrumb a:hover{color:var(--ink)}
+  .article-hero .eyebrow{color:var(--forest-deep)}
+  .article-hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.1rem,1.3rem+3vw,3.3rem);max-width:19ch;margin:.5rem 0 0}
+  .article-hero .lede{font-size:1.14rem;line-height:1.6;color:var(--ink-soft);max-width:68ch;margin-top:1rem}
+  .article-hero .byline{font-size:.86rem;color:var(--muted);margin-top:16px}
+  .article-hero .disclosure{font-size:.82rem;color:var(--muted);margin-top:8px;max-width:68ch;font-style:italic}
+  .hero-image{width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);margin-top:30px;display:block}
+  .prose{max-width:68ch;margin-top:10px}
+  .prose p{color:var(--ink-soft)}
+  .prose a{color:var(--forest-deep);font-weight:700;text-decoration:underline}
+</style>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "yw35a6a242");
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CMSWTCW06W"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());gtag('config', 'G-CMSWTCW06W');</script>
+</head>
+<body>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="/" aria-label="Best Dutch Ovens">
+    <svg class="logomark" width="36" height="36" viewBox="0 0 40 40" aria-hidden="true">
+      <defs><radialGradient id="lm" cx="34%" cy="26%" r="86%"><stop offset="0" stop-color="#299e5f"/><stop offset=".7" stop-color="#156837"/><stop offset="1" stop-color="#0e2a17"/></radialGradient></defs>
+      <circle cx="20" cy="20" r="19" fill="url(#lm)"/>
+      <circle cx="20" cy="20" r="18.4" fill="none" stroke="#cfa666" stroke-width="1.1" stroke-opacity=".92"/>
+      <circle cx="20" cy="20" r="15.3" fill="none" stroke="#e9f2ee" stroke-width=".6" stroke-opacity=".22"/>
+      <path d="M13.4 17.6h13.2v5.2a6.6 6.6 0 0 1-13.2 0Z" fill="#eef5f0"/>
+      <path d="M12.2 16.2h15.6" fill="none" stroke="#eef5f0" stroke-width="2" stroke-linecap="round"/>
+      <path d="M20 12.6v2.4" fill="none" stroke="#cfa666" stroke-width="1.9" stroke-linecap="round"/>
+      <path d="M11 20.2h1.6M27.4 20.2H29" fill="none" stroke="#cfa666" stroke-width="1.7" stroke-linecap="round"/>
+    </svg>
+    <span class="bn">Best&thinsp;Dutch&thinsp;Ovens</span>
+  </a>
+  <nav class="site" aria-label="Primary">
+    <a href="/#feature">Top pick</a><a href="/#compare">Compare</a><a href="/#picks">The six</a><a href="/#how">Method</a><a href="/#faq">FAQ</a>
+  <a href="/guides">All guides</a></nav>
+</div></header>
+
+<div class="wrap article-hero">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/guides">Guides</a> &rsaquo; Resizing a Dutch Oven Recipe</nav>
+  <span class="eyebrow">How-to &middot; Sizing &amp; Capacity</span>
+  <h1 class="serif">Your Recipe Says 6 Quarts but Your Pot Is 4.5: How to Resize It</h1>
+  <p class="lede">A recipe written for a 6-quart Dutch oven assumes a specific amount of floor space, wall height and liquid surface area &mdash; not just a round number of servings. Scale every ingredient by the same flat percentage and you can undercook the meat, scorch the base, or end up with three inches of unused headroom. There is a cleaner way to do the math, and two things in every braise that refuse to scale at all.</p>
+  <p class="byline">By <b>Ilane Tall</b> &middot; Updated December 5, 2026 &middot; Research-based.</p>
+  <p class="disclosure">Affiliate disclosure: we may earn a commission if you buy through the Amazon links on this page, at no extra cost to you.</p>
+  <img class="hero-image" src="/images/hero-how-to-resize-a-dutch-oven-recipe.webp" width="1600" height="900" loading="eager" fetchpriority="high" decoding="async" alt="A chuck roast braising in an enameled Dutch oven beside measuring cups and a halved recipe card on a kitchen counter">
+</div>
+
+<div class="wrap">
+
+  <section id="why-quarts">
+    <div class="kicker"><span class="eyebrow">Start here</span></div>
+    <h2 class="h2">Quarts measure the pot. They don't measure the meal.</h2>
+    <div class="prose">
+      <p>A Dutch oven's stated capacity &mdash; 4.5 quarts, 5.5 quarts, 7.25 quarts &mdash; is a measurement of how much the vessel holds to the rim, full stop. It says nothing about how many people a given recipe inside it will feed, because that number depends on what you put in the pot: a lean chicken braise with a lot of broth serves differently per quart than a dense, meat-heavy chili with almost no liquid at all. Two recipes that both call for "a 6-quart Dutch oven" can produce six very different portions, because the author picked that pot size for headroom and heat behavior, not as a stand-in for a serving count.</p>
+      <p>That matters the moment you try to resize one. The instinct is to treat quarts like a serving-size dial: my pot is smaller, so I'll make a smaller fraction of the recipe. But a recipe's yield and a pot's capacity are only loosely related to begin with, so "smaller fraction of the yield" and "fraction that actually fits and cooks properly in my pot" are two different calculations that happen to look similar. The one you actually want is the second one, and it starts from the pot, not from the number of servings.</p>
+      <p>It also doesn't help that Dutch oven capacities aren't evenly spaced. Going from a 6-quart pot down to a 4.5-quart one isn't a tidy half or a round third &mdash; it's a 25% cut in volume. Going up to a 7.25-quart pot isn't a clean third more, either; it's closer to 21% more. A recipe's structure &mdash; how much meat, how much liquid, how many aromatics &mdash; has to absorb an oddly-sized percentage change, and "oddly-sized" is exactly where flat guesses like "just make three-quarters of it" start to drift from what the pot in front of you can actually hold.</p>
+    </div>
+  </section>
+
+  <section id="ratio-method">
+    <div class="kicker"><span class="eyebrow">The method</span></div>
+    <h2 class="h2">The volume-ratio method: one number, applied on purpose</h2>
+    <div class="prose">
+      <p>The fix is arithmetic, not guesswork, and it only takes one number. Divide the capacity of the pot you own by the capacity the recipe was written for, and that fraction &mdash; the ratio &mdash; is what you multiply every volume-and-mass ingredient by: the meat in pounds, the stock and wine in cups, the chopped vegetables in cups. A recipe written for a 6-quart pot, resized into a 4.5-quart one, uses a ratio of 4.5 &divide; 6, or 0.75. The same recipe resized up into a 7.25-quart pot uses 7.25 &divide; 6, or roughly 1.21. Every ingredient that scales with bulk gets multiplied by that one number, and the pot ends up filled to roughly the same fraction of its own capacity that the original recipe intended &mdash; which is the entire point, since headroom is what keeps a braise from boiling over and what gives a stew room to reduce.</p>
+      <p>Not everything in the pot should get the full ratio, though. Salt, ground spices and small aromatics like garlic and chili flakes punch well above their volume, and recipes already tend to season slightly under what pure arithmetic would suggest for a larger batch, because flavor compounds don't dilute in a straight line the way mass does. A reasonable adjustment is to apply something closer to 80&ndash;85% of the ratio to salt and potent spices, taste partway through cooking, and add more only if it's actually flat &mdash; it is far easier to add salt to a braise that's already simmering than to fix one that went in too heavy from the start.</p>
+      <p>Whole, indivisible ingredients are the other exception the ratio can't touch cleanly. A recipe built around one bone-in chicken or one whole beef shank doesn't have a 0.75-sized version of that ingredient; you either buy a smaller bird or shank, split it, or accept that the protein-to-liquid ratio will shift slightly from what the original recipe intended. None of the three Le Creuset round ovens compared on this page differ in anything but <a href="/le-creuset-round-dutch-oven-vs-signature-deep-round-oven">how their round capacities step up</a>, so the ratio math below applies to any of them the same way &mdash; the shape of the problem is identical whichever one is on your stove.</p>
+    </div>
+  </section>
+
+  <section id="doesnt-scale">
+    <div class="kicker"><span class="eyebrow">What the ratio can't fix</span></div>
+    <h2 class="h2">Braising time and liquid reduction don't scale with volume</h2>
+    <div class="prose">
+      <p>Here is the part most "just multiply everything" advice skips: braising time is set by the size and density of the cut of meat and the temperature of the oven, not by how much pot is around it. A three-pound chuck roast needs roughly the same two and a half to three hours at a low, steady braise whether it's sitting in two cups of liquid in a 4.5-quart pot or four cups in a 7.25-quart one, because what has to happen &mdash; collagen breaking down into gelatin, fibers softening &mdash; happens at a rate the meat's own size and the oven's temperature control, not the surrounding liquid volume. Scaling the meat down by the capacity ratio and then also cutting the braise time by the same ratio is the single most common way a resized braise comes out tough: the smaller cut still needs close to the full cook time to actually tenderize.</p>
+      <p>Liquid reduction runs into the opposite problem, and it has nothing to do with quarts either &mdash; it comes down to the pot's diameter, because that's what sets how much liquid surface is exposed to evaporate. The <a href="/staubs-three-core-sizes-compared">step up in diameter from one capacity to the next</a> is real even within a single brand's own round lineup, and it means a wider, larger-capacity pot exposes more sauce surface area to the lid gap and the air than a narrower one does, even though it's holding more total liquid. A sauce left uncovered to reduce at the end of a braise can finish noticeably faster in the bigger pot and noticeably slower in the smaller one, for the same quantity of liquid relative to the recipe's ratio. The practical fix is to stop watching the clock and start watching the sauce: pull the lid when the original recipe says to, then reduce by eye and by spoon-coating, not by a timer that assumed a different pot's geometry.</p>
+      <p>Put together, these two facts mean a resized recipe needs the ratio applied to its ingredients and largely ignored for its clock. Keep the covered braising time close to the original, check doneness by how easily the meat shreds rather than by the minute mark, and treat the final uncovered reduction as a visual call every time, in every pot.</p>
+    </div>
+  </section>
+
+  <section id="searing">
+    <div class="kicker"><span class="eyebrow">Before the braise starts</span></div>
+    <h2 class="h2">Searing in a pot smaller than the recipe assumes</h2>
+    <div class="prose">
+      <p>Before any of the liquid goes in, most braise recipes start with a sear, and searing is governed by floor space, not capacity. A recipe written for a 6-quart pot assumes a base wide enough to brown two or three pounds of stew meat in one or two batches without the pieces touching. Move that same recipe into a 4.5-quart pot and the base is narrower &mdash; even after you've scaled the meat down by the capacity ratio, the floor area has shrunk by proportionally less than the volume did, because a pot gets both shorter and narrower as it gets smaller, and the relationship between those two dimensions isn't the same ratio you just used for the ingredients.</p>
+      <p>Crowd that smaller base with too much meat at once and the temperature of the pan collapses the moment the meat hits it, because cold protein pulls heat out of cast iron fast and there isn't enough exposed hot surface left to recover between pieces. The meat releases moisture instead of browning it off, and you get grey, steamed stew meat instead of the deep crust that builds the fond a braise's flavor depends on. The fix is simply to sear in smaller batches than the original recipe calls for whenever you've moved down a pot size, and to resist the temptation to rush it because "there's less meat now anyway" &mdash; there's less meat, but not proportionally less floor space, so crowding is still a real risk.</p>
+      <p>Moving up to a wider pot flips this in your favor: a 7.25-quart base can often sear the entire scaled-up batch of meat in one pass instead of the two or three the original recipe planned for, which actually shortens that stage of the recipe rather than lengthening it. It's one of the few places where a bigger pot genuinely saves time instead of just holding more.</p>
+    </div>
+  </section>
+
+  <section id="worked-example">
+    <div class="kicker"><span class="eyebrow">Worked example</span></div>
+    <h2 class="h2">One 6-quart braise, resized two directions</h2>
+    <div class="prose">
+      <p>Take a simple beef braise written for a 6-quart pot: three pounds of chuck, two cups of stock, one cup of red wine, two onions, four carrots and three celery stalks, browned in two batches, braised covered for about two and three-quarter hours, then reduced uncovered for ten to fifteen minutes. Apply the two ratios from above and the ingredient list changes like this, while the clock stays almost untouched.</p>
+    </div>
+    <div class="tablewrap"><table>
+      <thead>
+        <tr><th>Ingredient</th><th>6 qt (original)</th><th>&times; 0.75 for 4.5 qt</th><th>&times; 1.21 for 7.25 qt</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="name">Chuck roast</td><td>3 lb</td><td>2.25 lb (round to 2&ndash;2.25 lb)</td><td>3.6 lb (round to 3.5&ndash;3.75 lb)</td></tr>
+        <tr><td class="name">Beef stock</td><td>2 cups</td><td>1.5 cups</td><td>2.4 cups</td></tr>
+        <tr><td class="name">Red wine</td><td>1 cup</td><td>0.75 cup</td><td>1.2 cups</td></tr>
+        <tr><td class="name">Onions</td><td>2</td><td>1.5 (one large, one small)</td><td>2.4 (round to 2&ndash;3)</td></tr>
+        <tr><td class="name">Carrots</td><td>4</td><td>3</td><td>5</td></tr>
+        <tr><td class="name">Celery stalks</td><td>3</td><td>2.25 (round to 2)</td><td>3.6 (round to 3&ndash;4)</td></tr>
+        <tr><td class="name">Kosher salt (&times;0.8 ratio)</td><td>1 tsp</td><td>0.8 tsp (round to &frac34; tsp)</td><td>1.2 tsp (round to 1&ndash;1&frac14; tsp)</td></tr>
+        <tr class="win"><td class="name">Covered braise time</td><td>2 hr 45 min</td><td>2 hr 30&ndash;45 min &mdash; check by 2 hr 15 min</td><td>2 hr 45 min&ndash;3 hr &mdash; same cut, not longer per pound</td></tr>
+        <tr><td class="name">Searing batches</td><td>2 batches</td><td>2&ndash;3 smaller batches</td><td>1&ndash;2 batches</td></tr>
+      </tbody>
+    </table></div>
+    <div class="prose">
+      <p>Three things stand out once the numbers are on paper. First, the rounding always favors whole, buyable units &mdash; a butcher sells a 2.25-pound chuck roast close enough to the math that chasing the exact decimal isn't worth it. Second, the braise time barely moves in either direction, because the cut's thickness, not the pot's size, decided it; the smaller pot's roast is thinner relative to the liquid around it, so it's worth checking a touch early rather than assuming it needs less total time. Third, the salt only moved by the 0.8 adjustment, not the full capacity ratio, which is exactly the under-seasoning safety margin described above &mdash; taste before adding more.</p>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="kicker"><span class="eyebrow">The picks</span></div>
+    <h2 class="h2">Matched to the recipe you actually cook</h2>
+    <div class="prose">
+      <p>All three pots below are the same round Le Creuset line in three different capacities, which is exactly what makes them useful as a worked reference: the enamel, the lid and the handle design are consistent, so the only variable that changes the resizing math is the number stamped on the base. Which one fits your kitchen comes down to which size of recipe you cook most often, not which one is priced lowest or highest.</p>
+    </div>
+    <div class="picks">
+      <article class="pick">
+        <div class="rank">01<small>Scale down</small></div>
+        <div>
+          <h3 class="serif">Le Creuset Round Dutch Oven, 4.5 Qt., Cerise</h3>
+          <p class="who">Best if most recipes you cook are already written for two to four people</p>
+          <div class="rl2"><b>4.5 quarts</b><span>&middot;</span><b>Round</b><span>&middot;</span><b>Enameled cast iron</b><span>&middot;</span><span>Cerise</span></div>
+          <p class="body">This is the size to own if you're tired of running the 0.75 ratio on every recipe you find, because most weeknight braises and soups written for "a Dutch oven" without a specific capacity already assume something closer to this. It's the least expensive of the three pots compared on this page, which has nothing to do with capacity and everything to do with current demand &mdash; check today's listing rather than assuming a pattern.</p>
+          <p class="quote">If you keep halving 6-quart recipes by hand, this pot already fits the math you're doing anyway.</p>
+        </div>
+        <div class="aside">
+          <span class="pimg"><img src="/images/amazon-B00US0G54M.webp" alt="Le Creuset Round Dutch Oven, 4.5 quart, Cerise" width="800" height="800" loading="lazy" decoding="async"></span>
+          <a class="buy" href="https://www.amazon.com/dp/B00US0G54M?tag=bestdutch-ovens-20" rel="nofollow sponsored noopener" target="_blank">Check price &rarr;</a>
+        </div>
+      </article>
+      <article class="pick">
+        <div class="rank">02<small>Closest to 6 qt</small></div>
+        <div>
+          <h3 class="serif">Le Creuset Round Dutch Oven, 5.5 Qt., Sea Salt</h3>
+          <p class="who">Best if you want the least amount of resizing math overall</p>
+          <div class="rl2"><b>5.5 quarts</b><span>&middot;</span><b>Round</b><span>&middot;</span><b>Enameled cast iron</b><span>&middot;</span><span>Sea Salt</span></div>
+          <p class="body">A ratio of 5.5 &divide; 6 is 0.917 &mdash; close enough to 1 that most 6-quart recipes need only a light trim rather than a full recalculation, and close enough that a whole chicken or a single bone-in roast rarely needs to be swapped for a smaller bird. It's the priciest of the three compared here today; that reflects current Amazon demand on this specific size and color, not a statement about which capacity is "better."</p>
+          <p class="quote">The size that lets you cook most published recipes closest to as written, with the smallest adjustment.</p>
+        </div>
+        <div class="aside">
+          <span class="pimg"><img src="/images/amazon-B07MXNZNHN.webp" alt="Le Creuset Round Dutch Oven, 5.5 quart, Sea Salt" width="800" height="800" loading="lazy" decoding="async"></span>
+          <a class="buy" href="https://www.amazon.com/dp/B07MXNZNHN?tag=bestdutch-ovens-20" rel="nofollow sponsored noopener" target="_blank">Check price &rarr;</a>
+        </div>
+      </article>
+      <article class="pick">
+        <div class="rank">03<small>Scale up</small></div>
+        <div>
+          <h3 class="serif">Le Creuset Round Dutch Oven, 7.25 Qt., Flame</h3>
+          <p class="who">Best if you regularly cook 6-quart recipes for a crowd or to freeze leftovers</p>
+          <div class="rl2"><b>7.25 quarts</b><span>&middot;</span><b>Round</b><span>&middot;</span><b>Enameled cast iron</b><span>&middot;</span><span>Flame</span></div>
+          <p class="body">The 1.21 ratio for this size also happens to be the one direction where resizing saves real kitchen time &mdash; the wider base sears a scaled-up batch of meat in fewer rounds, as covered above. It sits in the middle of the three on price today. Worth checking the <a href="/best-le-creuset-signature-deep-round-oven-colors">available colorways across the line</a> if Flame isn't the shade you want; the capacity and resizing math are identical regardless of color.</p>
+          <p class="quote">Buy this size if you're always the one doubling the chili recipe for the whole table.</p>
+        </div>
+        <div class="aside">
+          <span class="pimg"><img src="/images/amazon-B00VWMFLQ8.webp" alt="Le Creuset Round Dutch Oven, 7.25 quart, Flame" width="800" height="800" loading="lazy" decoding="async"></span>
+          <a class="buy" href="https://www.amazon.com/dp/B00VWMFLQ8?tag=bestdutch-ovens-20" rel="nofollow sponsored noopener" target="_blank">Check price &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="when-to-halve">
+    <div class="kicker"><span class="eyebrow">The simpler option</span></div>
+    <h2 class="h2">When to just halve the recipe instead of resizing it</h2>
+    <div class="prose">
+      <p>The ratio method earns its keep when you're moving a recipe into a genuinely different pot. It's overkill when you're cooking in the same pot you always use and just want less food. If your 6-quart pot isn't going anywhere and you simply want to feed three people instead of six, halve the recipe directly &mdash; divide everything by exactly two &mdash; rather than calculating a capacity ratio that doesn't apply, because the pot hasn't changed size at all. A Dutch oven tolerates being under-filled far better than over-filled: a half batch sitting in a 6-quart pot with extra headroom braises fine; it's a full batch crammed into a pot too small for it that causes problems.</p>
+      <p>Halving is also the more honest move whenever the capacity ratio would land on an ingredient that genuinely can't be split that way. Dividing a recipe built around one whole chicken by 0.75 doesn't give you a sensible chicken; buying a smaller bird, or simply making a straight half recipe with half a chicken's worth of pieces, sidesteps the problem instead of forcing arithmetic onto something sold whole. The same logic applies to a single rack of ribs, a single pork shoulder, or anything else that doesn't come in fractional units at the butcher counter.</p>
+      <p>Finally, halve rather than resize when the ratio would push you into oddly specific fractional measurements that aren't worth the precision &mdash; 0.6 of an egg, a third of a bay leaf. The ratio method is for genuinely different pot sizes, where getting the capacity match right actually changes whether the braise fits and cooks properly. For "same pot, fewer leftovers," simple division is faster and just as accurate.</p>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="kicker"><span class="eyebrow">Our method</span></div>
+    <h2 class="h2">How we compared</h2>
+    <div class="cols">
+      <div class="panel">
+        <span class="eyebrow">What we did</span>
+        <h3>Published capacities and how cast iron behaves</h3>
+        <p>We compared the published capacities of the three Le Creuset round Dutch ovens named on this page &mdash; 4.5, 5.5 and 7.25 quarts &mdash; and worked the resizing math from those figures directly, cross-referenced against how braising, searing and liquid reduction behave in enameled cast iron generally, a well-documented set of cooking physics that doesn't change by brand. Where a specification isn't published for a given size or color, we say so rather than estimate it.</p>
+      </div>
+      <div class="panel">
+        <span class="eyebrow">What we didn&rsquo;t</span>
+        <h3>We don&rsquo;t run a testing lab</h3>
+        <p>We do not physically test these specific pots, we do not own them, and we have no star ratings or review counts for the listings named here, so we don&rsquo;t publish any. The worked example above is a standard braise recipe run through the arithmetic, not a dish we cooked three times to compare. See more about our approach on the <a href="/about">About page</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="kicker"><span class="eyebrow">FAQ</span></div>
+    <h2 class="h2">Common questions</h2>
+    <div class="panel faq" style="margin-top:22px">
+      <details open><summary>Can I just multiply every ingredient by the quart ratio?</summary><p>For meat, stock and chopped vegetables, yes &mdash; divide your pot's capacity by the recipe's stated capacity and multiply those ingredients by that number. Salt and potent ground spices scale better at roughly 80&ndash;85% of that ratio, and whole ingredients like a single chicken or a rack of ribs don't scale at all; buy a smaller or larger whole item instead, or make a straight half recipe.</p></details>
+      <details><summary>Does braising time change when I resize a recipe?</summary><p>Barely. Braising time is set by the size and density of the cut of meat and the oven's temperature, not by the pot's capacity or how much liquid surrounds it. Keep the covered braise time close to the original recipe and check doneness by how easily the meat shreds rather than by the clock.</p></details>
+      <details><summary>Why does my sauce reduce faster in a bigger Dutch oven?</summary><p>Reduction speed depends on the pot's diameter, because a wider base exposes more liquid surface area to the air once the lid comes off, even though a bigger pot is holding more total liquid. Reduce by eye and by spoon-coating rather than by a timer borrowed from a differently-sized pot.</p></details>
+      <details><summary>Should I sear in more batches if I move to a smaller pot?</summary><p>Yes. A smaller pot's base shrinks by less than its volume does, so even scaled-down meat can crowd the floor space and steam instead of brown. Sear in smaller batches than the original recipe calls for whenever you've moved down a pot size, and sear in fewer, larger batches when you've moved up.</p></details>
+    </div>
+  </section>
+
+  <section id="keep-reading">
+    <div class="kicker"><span class="eyebrow">Keep reading</span></div>
+    <h2 class="h2">More from Best Dutch Ovens</h2>
+    <div class="cols" style="margin-top:22px">
+      <a class="panel" style="text-decoration:none;display:block" href="/le-creuset-round-dutch-oven-vs-signature-deep-round-oven">
+        <span class="eyebrow" style="color:var(--brass-text)">Comparison</span>
+        <h3 class="serif" style="margin-top:6px">Le Creuset's Two Round Lines: Round Dutch Oven vs Signature Deep Round Oven</h3>
+        <p>Two round lineups, different capacity steps and a slightly different wall profile. What actually changes between them. <span style="color:var(--forest-deep);font-weight:700">Read &rarr;</span></p>
+      </a>
+      <a class="panel" style="text-decoration:none;display:block" href="/staubs-three-core-sizes-compared">
+        <span class="eyebrow" style="color:var(--brass-text)">Buying guide</span>
+        <h3 class="serif" style="margin-top:6px">Staub's Three Core Sizes: 4-Quart, 5.5-Quart and 7-Quart Cocottes Compared</h3>
+        <p>The same step-up-in-size problem from a different brand's lineup, worked out properly. <span style="color:var(--forest-deep);font-weight:700">Read &rarr;</span></p>
+      </a>
+      <a class="panel" style="text-decoration:none;display:block" href="/unfamiliar-dutch-oven-brands-on-amazon-worth-buying">
+        <span class="eyebrow" style="color:var(--brass-text)">Honest take</span>
+        <h3 class="serif" style="margin-top:6px">WOKINS, NSIRONS and Other Unfamiliar Dutch Oven Brands: What to Check First</h3>
+        <p>If you're resizing a recipe around an off-brand pot, the published capacity is the first number worth verifying. <span style="color:var(--forest-deep);font-weight:700">Read &rarr;</span></p>
+      </a>
+      <a class="panel" style="text-decoration:none;display:block" href="/guides">
+        <span class="eyebrow" style="color:var(--brass-text)">The library</span>
+        <h3 class="serif" style="margin-top:6px">All Guides</h3>
+        <p>Every comparison and buying guide on this site, updated and kept current. <span style="color:var(--forest-deep);font-weight:700">Browse &rarr;</span></p>
+      </a>
+    </div>
+  </section>
+
+</div>
+
+<footer class="site"><div class="wrap">
+  <div class="fbrand">Best Dutch Ovens</div>
+  <p>Independent, research-based comparisons of enameled cast iron Dutch ovens.</p>
+  <p style="margin:.5rem 0 0"><a href="/about">About</a> &middot; <a href="/guides">All guides</a> &middot; <a href="/contact">Contact</a> &middot; <a href="/privacy">Privacy</a></p>
+  <p>Reader-supported: we may earn a commission when you buy through our links, at no additional cost to you. Comparisons are based on published specs and current prices; we do not physically test products. Prices change frequently — confirm the current price on Amazon before buying. As an Amazon Associate, we earn from qualifying purchases. © 2026 Best Dutch Ovens.</p>
+</div></footer>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Your Recipe Says 6 Quarts but Your Pot Is 4.5: How to Resize a Dutch Oven Recipe",
+ "description": "A braise written for a 6-quart pot doesn't just shrink by ratio when you own a 4.5-quart or a 7.25-quart one. The volume math that actually works, and the two things that never scale.",
+ "image": "https://best-dutch-ovens.com/images/hero-how-to-resize-a-dutch-oven-recipe.webp",
+ "author": { "@type": "Person", "name": "Ilane Tall" },
+ "publisher": { "@type": "Organization", "name": "Best Dutch Ovens" },
+ "datePublished": "2026-12-05",
+ "dateModified": "2026-12-05",
+ "mainEntityOfPage": "https://best-dutch-ovens.com/how-to-resize-a-dutch-oven-recipe"
+}
+</script>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "HowTo",
+ "name": "How to Resize a Dutch Oven Recipe",
+ "description": "A braise written for a 6-quart pot doesn't just shrink by ratio when you own a 4.5-quart or a 7.25-quart one. The volume math that actually works, and the two things that never scale.",
+ "step": [
+  { "@type": "HowToStep", "name": "Find the capacity ratio", "text": "Divide the capacity of the pot you own by the capacity the recipe was written for. That fraction is the ratio you apply to the recipe's ingredients." },
+  { "@type": "HowToStep", "name": "Scale meat, liquid and vegetables by the ratio", "text": "Multiply the meat, stock, wine and chopped vegetables by the capacity ratio, rounding to practical, buyable quantities." },
+  { "@type": "HowToStep", "name": "Scale salt and spices more conservatively", "text": "Apply roughly 80 to 85 percent of the capacity ratio to salt and potent ground spices, then taste partway through cooking before adding more." },
+  { "@type": "HowToStep", "name": "Keep the braise time close to the original", "text": "Braising time is set by the size and density of the cut of meat, not the pot's capacity, so keep the covered braise time close to the original recipe and check doneness by how easily the meat shreds." },
+  { "@type": "HowToStep", "name": "Reduce by eye, not by the clock", "text": "Liquid reduction speed depends on the pot's diameter and exposed surface area, so judge the final uncovered reduction by spoon-coating rather than a timer from a differently sized pot." },
+  { "@type": "HowToStep", "name": "Adjust searing batches to the pot's floor space", "text": "Sear in smaller batches than the original recipe calls for when moving to a smaller pot, and in fewer, larger batches when moving to a wider one." }
+ ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Can I just multiply every ingredient by the quart ratio?",
+   "acceptedAnswer": { "@type": "Answer", "text": "For meat, stock and chopped vegetables, yes: divide your pot's capacity by the recipe's stated capacity and multiply those ingredients by that number. Salt and potent ground spices scale better at roughly 80 to 85 percent of that ratio, and whole ingredients like a single chicken don't scale at all." }
+  },
+  {
+   "@type": "Question",
+   "name": "Does braising time change when I resize a recipe?",
+   "acceptedAnswer": { "@type": "Answer", "text": "Barely. Braising time is set by the size and density of the cut of meat and the oven's temperature, not by the pot's capacity. Keep the covered braise time close to the original recipe and check doneness by how easily the meat shreds." }
+  },
+  {
+   "@type": "Question",
+   "name": "Why does my sauce reduce faster in a bigger Dutch oven?",
+   "acceptedAnswer": { "@type": "Answer", "text": "Reduction speed depends on the pot's diameter, because a wider base exposes more liquid surface area to the air once the lid comes off, even though a bigger pot holds more total liquid. Reduce by eye rather than by a timer borrowed from a differently sized pot." }
+  },
+  {
+   "@type": "Question",
+   "name": "Should I sear in more batches if I move to a smaller pot?",
+   "acceptedAnswer": { "@type": "Answer", "text": "Yes. A smaller pot's base shrinks by less than its volume does, so even scaled-down meat can crowd the floor space and steam instead of brown. Sear in smaller batches when moving down a pot size, and fewer, larger batches when moving up." }
+  }
+ ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Dutch ovens referenced in this resizing guide",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Product",
+        "name": "Le Creuset Enameled Cast Iron Round Dutch Oven, 4.5 qt., Cerise",
+        "image": "https://best-dutch-ovens.com/images/amazon-B00US0G54M.webp",
+        "brand": { "@type": "Brand", "name": "Le Creuset" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "Le Creuset Enameled Cast Iron Round Dutch Oven, 5.5 qt., Sea Salt",
+        "image": "https://best-dutch-ovens.com/images/amazon-B07MXNZNHN.webp",
+        "brand": { "@type": "Brand", "name": "Le Creuset" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "Le Creuset Enameled Cast Iron Round Dutch Oven, 7.25 qt., Flame",
+        "image": "https://best-dutch-ovens.com/images/amazon-B00VWMFLQ8.webp",
+        "brand": { "@type": "Brand", "name": "Le Creuset" }
+      }
+    }
+  ]
+}
+</script>
+
+<script src="/site.js" defer></script>
+</body>
+</html>
