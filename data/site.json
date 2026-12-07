@@ -600,6 +600,16 @@
       "minutes": 15,
       "date": "2026-12-06",
       "featured": true
+    },
+    {
+      "slug": "carote-7-quart-vs-5-quart-does-it-scale-up",
+      "title": "CAROTE's 7-Quart Dutch Oven: Does a Budget Brand Scale Up as Well as It Sizes Down?",
+      "description": "CAROTE built its name on an inexpensive five-quart pot. Its 7-quart listing costs much more per pot. Whether the construction actually holds up at the larger size, or the savings just evaporate.",
+      "category": "Honest take",
+      "hero": "hero-carote-7-quart-vs-5-quart-does-it-scale-up",
+      "minutes": 14,
+      "date": "2026-12-07",
+      "featured": true
     }
   ]
 }
