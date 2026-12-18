@@ -680,6 +680,16 @@
       "minutes": 16,
       "date": "2026-12-17",
       "featured": true
+    },
+    {
+      "slug": "staub-metric-vs-quart-sizing-on-amazon",
+      "title": "Staub's 26cm, 5-Liter Listing: The Same Pot in Metric, and Why It Confuses Buyers",
+      "description": "One Staub cocotte is listed by centimeters and liters instead of quarts, and it lines up almost exactly with two of the brand's own 5.5-quart listings. How to compare capacity across the two measurement systems without guessing.",
+      "category": "Honest take",
+      "hero": "hero-staub-metric-vs-quart-sizing-on-amazon",
+      "minutes": 13,
+      "date": "2026-12-18",
+      "featured": true
     }
   ]
 }
