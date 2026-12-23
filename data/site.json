@@ -730,6 +730,16 @@
       "minutes": 15,
       "date": "2026-12-22",
       "featured": true
+    },
+    {
+      "slug": "best-dutch-ovens-for-teachers-nurses-and-busy-schedules",
+      "title": "The Best Dutch Ovens for Teachers, Nurses and Other Short-on-Time Cooks",
+      "description": "Three reliable one-pot dutch ovens for cooks who leave the house before sunrise and want dinner mostly hands-off by the time they're back.",
+      "category": "Roundup",
+      "hero": "hero-best-dutch-ovens-for-teachers-nurses-and-busy-schedules",
+      "minutes": 14,
+      "date": "2026-12-23",
+      "featured": true
     }
   ]
 }
