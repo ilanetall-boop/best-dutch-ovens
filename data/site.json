@@ -750,6 +750,16 @@
       "minutes": 15,
       "date": "2026-12-24",
       "featured": true
+    },
+    {
+      "slug": "best-dutch-ovens-for-cobblers-and-other-desserts",
+      "title": "The Best Dutch Ovens for Cobblers, Crisps and Other Baked Desserts",
+      "description": "The same pot that braises short ribs can turn out a deep-dish apple cobbler. Three dutch ovens sized right for dessert portions, not just dinner.",
+      "category": "Roundup",
+      "hero": "hero-best-dutch-ovens-for-cobblers-and-other-desserts",
+      "minutes": 15,
+      "date": "2026-12-25",
+      "featured": true
     }
   ]
 }
