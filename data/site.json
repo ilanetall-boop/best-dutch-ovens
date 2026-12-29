@@ -790,6 +790,16 @@
       "minutes": 16,
       "date": "2026-12-28",
       "featured": true
+    },
+    {
+      "slug": "best-dutch-ovens-under-50",
+      "title": "The Best Dutch Ovens Under $50",
+      "description": "Fifty dollars won't buy a French import, but it still buys real enameled cast iron that sears, braises and goes in the oven. Three that earn the price.",
+      "category": "Roundup",
+      "hero": "hero-best-dutch-ovens-under-50",
+      "minutes": 16,
+      "date": "2026-12-29",
+      "featured": true
     }
   ]
 }
