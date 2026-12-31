@@ -810,6 +810,16 @@
       "minutes": 15,
       "date": "2026-12-30",
       "featured": true
+    },
+    {
+      "slug": "best-dutch-oven-brands",
+      "title": "Best Dutch Oven Brands, Compared",
+      "description": "Five names show up again and again in Dutch oven searches. One pick from each, and what actually separates the French imports from the American and budget-import options.",
+      "category": "Roundup",
+      "hero": "hero-best-dutch-oven-brands",
+      "minutes": 15,
+      "date": "2026-12-31",
+      "featured": true
     }
   ]
 }
