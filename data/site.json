@@ -830,6 +830,16 @@
       "minutes": 14,
       "date": "2027-01-01",
       "featured": true
+    },
+    {
+      "slug": "best-dutch-ovens-for-turkey",
+      "title": "Best Dutch Ovens for Roasting a Whole Turkey",
+      "description": "A chicken-size pot will not close over a turkey breast. Three Dutch ovens with the capacity and shape for the bird, not just the chicken.",
+      "category": "Roundup",
+      "hero": "hero-best-dutch-ovens-for-turkey",
+      "minutes": 15,
+      "date": "2027-01-02",
+      "featured": true
     }
   ]
 }
